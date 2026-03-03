@@ -1,0 +1,59 @@
+﻿# ==============================
+# Visual Studio / .NET Ignore
+# ==============================
+
+## Build results
+bin/
+obj/
+Debug/
+Release/
+
+## Visual Studio hidden workspace files
+.vs/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Auto-generated files
+*.Designer.cs
+*.generated.cs
+
+## NuGet
+*.nupkg
+packages/
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## OS generated files
+.DS_Store
+Thumbs.db
+
+## Logs (optional)
+*.log
+Logs/QuestionsLogs/*
+
+## Test results
+TestResults/
+*.trx
+
+## Publish output
+publish/
+*.Publish.xml
+
+## Ignore Visual Studio Code workspace settings
+*.sln.ide
+*.sln.iml
+
+# ==============================
+# Keep your source code and project files
+# *.cs, *.csproj, *.sln, README.md, UML diagrams, Seeds, Models
+# ==============================
